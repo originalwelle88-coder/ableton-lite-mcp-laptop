@@ -1,0 +1,13 @@
+# Fremd-Installer / Binaries (nicht weiterverteilen – siehe README)
+*.exe
+*.zip
+*.msi
+Tools/
+
+# OS / Editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+*~
+.vscode/
+.idea/

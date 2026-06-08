@@ -1,0 +1,54 @@
+==========================================================
+  MIDI-CLIPS  ·  C-Dur  ·  90 BPM  ·  4 Takte
+==========================================================
+
+DATEIEN
+  Akkorde_C-Dur_C-G-Am-F.mid   Akkordfolge  C - G - Am - F  (I - V - vi - IV)
+                               je 1 ganze Note pro Takt
+  Bassline_C-Dur.mid           Passende Bassline: Grundton + Quinte pro Takt
+  Melodie_Lead_C-Dur.mid       Lead-Melodie ueber die Folge (zum Drueberspielen
+                               oder als Vorlage zum Selber-Variieren)
+  Drums_Backbeat_90bpm.mid     Schlagzeug (Kanal 10, GM-Drums): Backbeat-Groove
+
+DIE AKKORDE (pro Takt)
+  Takt 1  C   = C4 E4 G4
+  Takt 2  G   = G3 B3 D4
+  Takt 3  Am  = A3 C4 E4
+  Takt 4  F   = F3 A3 C4
+
+DIE BASSLINE (Grundton -> Quinte, je eine Halbe)
+  Takt 1  C2 -> G2
+  Takt 2  G2 -> D3
+  Takt 3  A2 -> E3
+  Takt 4  F2 -> C3
+
+DIE LEAD-MELODIE (Register ca. F4-G5, Akkordtoene auf Zaehlzeit 1)
+  Takt 1  E5 G5 E5 C5 D5
+  Takt 2  D5 B4 D5 G5 E5
+  Takt 3  C5 E5 C5 A4 B4
+  Takt 4  C5 A4 F4 A4 C5   (loest nach C auf -> Loop)
+
+DAS DRUM-PATTERN (Kanal 10 / GM-Drums, klassischer Backbeat)
+  Kick (36)        auf Zaehlzeit 1 und 3
+  Snare (38)       auf Zaehlzeit 2 und 4  (Backbeat)
+  Closed HiHat(42) auf jeder Achtel  (Downbeats etwas lauter)
+  Open HiHat (46)  letzte Achtel von Takt 4  (kleiner Fill in den Loop)
+  Crash (49)       auf dem allerersten Schlag
+  -> In Ableton ein Drum Rack / Kit auf die Spur ziehen (z.B. "909",
+     "Kit-Core" o.ae.). GM-Mapping passt; falls ein Sound auf dem falschen
+     Pad liegt, Note im Clip auf den passenden Pad verschieben.
+
+SO BENUTZT DU SIE IN ABLETON LIVE 12
+  1. Beide .mid-Dateien einfach per Drag & Drop in die Session ziehen
+     (jede landet als Clip auf einer eigenen Spur).
+  2. Auf die Akkord-Spur ein Instrument ziehen (z. B. Piano/Pad),
+     auf die Bass-Spur einen Bass/Synth.
+  3. Tempo auf 90 BPM stellen, Clips starten -> Loop laeuft.
+  4. Eine DRITTE MIDI-Spur anlegen, dein USB-Keyboard als "MIDI From"
+     waehlen, Spur scharf schalten (Arm) -> live dazu spielen.
+
+ZUM MITSPIELEN / IMPROVISIEREN (passt alles auf C-Dur)
+  C-Dur-Tonleiter:        C  D  E  F  G  A  H(B)  C
+  Sicher klingende Toene: C E G  (Akkordtoene) als Anker,
+  Pentatonik (sehr easy): C  D  E  G  A
+==========================================================

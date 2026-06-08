@@ -1,0 +1,26 @@
+==========================================================
+  ABLETON LIVE 12 LITE - SETUP (dieser Laptop)
+==========================================================
+
+Lite = die KOSTENLOSE Vollversion (kein Trial, kann speichern).
+Du brauchst dafuer einen LITE-LIZENZCODE, der deiner Hardware
+beilag (Numark Party Mix oder MIDI-Keyboard). Ohne Code gibt es
+nur die 90-Tage-Trial (kann nicht speichern).
+
+REIHENFOLGE:
+ [1] Lite-Code suchen (Box/Beipackzettel/Hersteller-Konto)
+ [2] Rechtsklick auf "1-Lite-vorbereiten.ps1" -> Mit PowerShell ausfuehren
+     (oeffnet Ableton-Login/Einloesen/Download und bietet ASIO4ALL an)
+ [3] Live 12 installieren + mit Ableton-Konto autorisieren
+ [4] Audio: ASIO4ALL + Buffer-Settings  (Tools\ASIO4ALL_2_20_1.exe)
+ [5] MIDI-Geraete an: Keyboard / Party Mix / DP-2000
+ [6] MIDI-Clips importieren (Ordner MIDI-Clips\)
+ [7] Live dazuspielen
+ [8] OPTIONAL: Python+uv -> AbletonMCP -> Claude-Anbindung
+
+ALLE DETAILS:        ABLETON-LIVE-12-LITE-EINRICHTUNG.md
+Numark Party Mix:    Numark-PartyMix-Setup.md
+NUX DP-2000:         NUX-DP2000-Setup.md
+Fertige Clips:       MIDI-Clips\  (Drums/Bass/Akkorde/Lead, C-Dur 90 BPM)
+ASIO4ALL-Installer:  Tools\ASIO4ALL_2_20_1.exe  (v2.20, schon geladen)
+==========================================================

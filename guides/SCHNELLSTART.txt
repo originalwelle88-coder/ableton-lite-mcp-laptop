@@ -1,0 +1,33 @@
+==========================================================
+  ABLETONMCP – SCHNELLSTART  (Windows · Ableton Live 12)
+==========================================================
+
+Diesen Ordner auf deinen MUSIK-PC kopieren (dort, wo Ableton
+und das USB-Keyboard sind). Dann der Reihe nach:
+
+[0] VORAUSSETZUNGEN (in PowerShell pruefen)
+    python --version      -> sonst: https://www.python.org/downloads/  ("Add to PATH" anhaken)
+    uv --version          -> sonst:  powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+    (Claude Code oder Claude Desktop installiert)
+
+[1] REMOTE-SCRIPT INSTALLIEREN
+    Rechtsklick auf "1-Remote-Script-installieren.ps1" -> Mit PowerShell ausfuehren
+    (kopiert das Script automatisch in deinen Live-12-Ordner)
+
+[2] IN ABLETON AKTIVIEREN
+    Ableton Live 12 starten -> Strg+, -> "Link, Tempo & MIDI"
+    Control Surface = "AbletonMCP",  Input = None,  Output = None
+
+[3] CLAUDE VERBINDEN
+    Claude Code:    claude mcp add --transport stdio AbletonMCP uvx ableton-mcp
+    Claude Desktop: Inhalt von config\claude_desktop_config.json einfuegen, App neu starten
+
+[4] TESTEN
+    Claude sagen: "Hol dir die Session-Infos aus Ableton."
+    Klappt es -> Verbindung steht.
+
+Details, Keyboard-Setup & Troubleshooting:  README.md
+Numark Party Mix einbinden:                Numark-PartyMix-Setup.md
+NUX DP-2000 (Drum-Pad) einbinden:          NUX-DP2000-Setup.md
+Fertige MIDI-Clips (Drums/Bass/Akkorde/Lead):  Ordner MIDI-Clips\
+==========================================================
